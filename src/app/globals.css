@@ -46,6 +46,8 @@
   .hub-core b{font-size:29px}
   .core-mark{right:26px;top:40px}
 }
+.contact-icon svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.contact-icon.whatsapp-icon{background:#e9f8ef;color:#159957}
 
 /* Use the supplied full Dialhub logo image in every visible brand placement. */
 .site-header{height:100px}
