@@ -212,3 +212,7 @@
   .service-story-visual figcaption b{font-size:20px}
   .story-list{grid-template-columns:1fr}
 }
+
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 5px 20px rgba(16,67,91,.045)}
+section[id]{scroll-margin-top:116px}
+@media(max-width:650px){section[id]{scroll-margin-top:98px}}
