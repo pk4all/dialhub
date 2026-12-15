@@ -216,3 +216,100 @@
 .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 5px 20px rgba(16,67,91,.045)}
 section[id]{scroll-margin-top:116px}
 @media(max-width:650px){section[id]{scroll-margin-top:98px}}
+
+/* Dialhub.app inspired refresh: soft aqua fields, deep ink, and rounded cards. */
+:root{--blue:#1598a8;--blue-deep:#0b2b63;--ink:#102b3a;--muted:#586f7d;--pale:#e2faf7;--line:#cfeae8}
+html{scroll-behavior:smooth}
+.site-header{background:rgba(255,255,255,.92);border-bottom-color:rgba(15,77,92,.08);box-shadow:0 5px 22px rgba(15,65,80,.06)}
+.site-header nav a{font-size:12px;font-weight:600;color:#435a67}
+.site-header nav a:hover{color:var(--blue)}
+.nav-cta{padding:12px 17px;border-radius:999px;background:linear-gradient(105deg,#0e2b64,#536de0);color:#fff;box-shadow:0 7px 17px rgba(25,55,125,.14)}
+.nav-cta:hover{color:#fff;transform:translateY(-1px)}
+.mobile-nav{display:none}
+.hero{background:linear-gradient(118deg,#eafff9 0%,#d8f8f6 55%,#e7faff 100%)}
+.hero:before{content:"";position:absolute;z-index:0;width:590px;height:590px;border-radius:50%;right:-110px;top:-245px;background:rgba(74,210,207,.13);box-shadow:0 0 0 76px rgba(67,198,200,.045)}
+.hero-grid{opacity:.2}
+.hero-inner,.hero-bottom{z-index:1}
+h1,h2{letter-spacing:-3px}
+h1{font-size:clamp(48px,5.4vw,72px);line-height:1.04;margin:25px 0 19px}
+.hero-lede{font-size:14px;max-width:465px;color:#4e6977}
+.eyebrow{letter-spacing:1.7px}
+.button{border-radius:999px;padding:15px 21px;gap:16px}
+.button-primary{background:linear-gradient(105deg,#102b63,#536ce0);box-shadow:0 8px 20px rgba(30,61,132,.16)}
+.text-link{color:#385b68}
+.hero-proof{color:#5f7883}
+.hero-bottom{border-top-color:rgba(14,99,111,.15);color:#476a75}
+.section-pad{padding-top:104px;padding-bottom:104px}
+.services{background:#fff}
+.section-intro h2,.approach h2,.contact h2{font-size:clamp(37px,4vw,48px);letter-spacing:-2.6px}
+.section-intro>p{font-size:13px;color:#607581}
+.service-card{border-radius:18px;padding:32px;border-color:#dceceb;box-shadow:0 12px 32px rgba(17,76,90,.055)}
+.comm-card{background:linear-gradient(140deg,#eefcf9 0%,#fff 76%)}
+.infra-card{background:linear-gradient(140deg,#f2fbff 0%,#fff 76%)}
+.card-icon{border-radius:14px;background:#e4f8f6;border-color:#d1efec}
+.card-link{border-top-color:#dceceb}
+.showcase{background:#dff9f6}
+.showcase-card{border-radius:18px;box-shadow:0 13px 34px rgba(14,65,77,.1)}
+.showcase-support{border-radius:18px}
+.support-art{background:radial-gradient(circle at 52% 48%,#d9f6f2 0%,#eafbf8 50%,#f8fcfd 78%)}
+.service-story{padding:96px 0}
+.communication-story{background:#e4faf7}
+.infrastructure-story{background:#fff;border-top-color:#e2efef}
+.service-story-visual{border-radius:20px;box-shadow:0 20px 46px rgba(15,65,81,.14)}
+.service-story-copy h2{font-size:clamp(36px,4vw,48px);letter-spacing:-2.6px}
+.story-list li:before{background:#dff5f1;color:#078796}
+.process{background:#e7faf8}
+.process-heading h2{font-size:clamp(36px,4vw,46px);letter-spacing:-2.6px}
+.process-steps li{padding:22px 20px 24px;background:rgba(255,255,255,.9);border:1px solid #d7eeeb;border-radius:17px;box-shadow:0 9px 24px rgba(16,75,83,.045)}
+.process-steps:before{left:70px;right:70px;border-color:#a9dad9}
+.process-icon{background:#e6f8f6;border-color:#ccebe7;color:#108d9a;box-shadow:none}
+.approach{background:#d7f7f4;color:var(--ink)}
+.approach:after{border-color:rgba(21,152,168,.12);box-shadow:0 0 0 35px rgba(21,152,168,.035),0 0 0 75px rgba(21,152,168,.025)}
+.eyebrow-light{color:#0c8895}
+.eyebrow-light .eyebrow-line{background:#0c8895}
+.approach h2{color:var(--ink)}
+.approach-heading>p{color:#566e79}
+.values{color:#087f8b}
+.values i{background:#56bac1}
+.approach-list{border-color:rgba(12,93,107,.2)}
+.approach-item{border-color:rgba(12,93,107,.2)}
+.approach-num,.approach-arrow{color:#0d91a0}
+.approach-item p{color:#58717d}
+.contact{background:#effbfa}
+.contact-card{border-radius:18px;border-color:#d9ecea;box-shadow:0 15px 38px rgba(16,75,88,.08)}
+.person-avatar{background:#ddf5f3;color:#087e8c}
+.contact-icon{background:#e7f7f6;color:#128b98}
+.site-footer{border-top-color:#dcebea}
+.copyright{color:#748994}
+@media(max-width:900px){
+  .section-pad{padding-top:82px;padding-bottom:82px}
+  .hero:before{width:470px;height:470px;right:-180px;top:-160px}
+  .service-card{padding:26px}
+}
+@media(max-width:650px){
+  .site-header{height:84px}
+  .site-header nav,.site-header .nav-cta{display:none}
+  .mobile-nav{display:block;position:relative;margin-left:auto}
+  .mobile-nav-toggle{position:relative;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid #d5e9e9;border-radius:50%;background:#fff;cursor:pointer}
+  .mobile-menu-icon,.mobile-nav-toggle:before,.mobile-nav-toggle:after{content:"";position:absolute;width:17px;height:2px;border-radius:2px;background:#173847;transition:transform .2s,opacity .2s}
+  .mobile-nav-toggle:before{transform:translateY(-5px)}
+  .mobile-nav-toggle:after{transform:translateY(5px)}
+  .mobile-nav.is-open .mobile-menu-icon{opacity:0}
+  .mobile-nav.is-open .mobile-nav-toggle:before{transform:rotate(45deg)}
+  .mobile-nav.is-open .mobile-nav-toggle:after{transform:rotate(-45deg)}
+  .mobile-nav-panel{position:absolute;top:calc(100% + 12px);right:0;z-index:60;width:min(270px,calc(100vw - 40px));display:grid;gap:2px;padding:10px;border:1px solid #d7eae8;border-radius:16px;background:#fff;box-shadow:0 16px 40px rgba(12,59,74,.15)}
+  .mobile-nav-panel a{padding:12px 13px;border-radius:10px;color:#284650;font-size:13px;font-weight:600}
+  .mobile-nav-panel a:hover{background:#eaf9f7}
+  .mobile-nav-panel .mobile-nav-cta{margin-top:5px;background:linear-gradient(105deg,#102b63,#536ce0);color:#fff;text-align:center}
+  .hero{background:linear-gradient(160deg,#e7fcf8,#d8f8f6 55%,#effcff)}
+  .hero:before{width:360px;height:360px;right:-190px;top:250px}
+  h1{font-size:clamp(43px,11vw,56px);letter-spacing:-2.4px}
+  .hero-lede{font-size:13px}
+  .section-pad{padding-top:68px;padding-bottom:68px}
+  .section-intro h2,.approach h2,.contact h2{font-size:36px}
+  .service-card{border-radius:17px;padding:24px 20px}
+  .service-story{padding:66px 0}
+  .service-story-visual{border-radius:18px}
+  .process-steps li{padding:18px 17px}
+  .process-steps:before{left:53px;right:53px}
+}

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import MobileMenu from "./MobileMenu";
 import SolarSystem from "./SolarSystem";
 
 const communicationServices = [
@@ -55,6 +56,7 @@ export default function Home() {
             <a href="#services">Services</a><a href="#solutions">Solutions</a><a href="#how-we-work">How we work</a><a href="#contact">Contact</a>
           </nav>
           <a className="nav-cta" href="tel:+919910080091">Let&apos;s talk <ArrowIcon /></a>
+          <MobileMenu />
         </div>
       </header>
 
@@ -62,14 +64,14 @@ export default function Home() {
         <div className="hero-grid" aria-hidden="true" />
         <div className="container hero-inner">
           <div className="hero-copy">
-            <div className="eyebrow"><span className="eyebrow-line" /> IT & business technology consultant</div>
-            <h1>Technology that<br /><em>moves business</em><br />forward.</h1>
-            <p className="hero-lede">From the first hello to the systems behind it, we help your business connect, communicate, and grow.</p>
+            <div className="eyebrow"><span className="eyebrow-line" /> Business communication & IT services</div>
+            <h1>Business communication.<br /><em>IT that works.</em></h1>
+            <p className="hero-lede">We bring calling, CRM, networks, hosting, and ongoing IT support together around the way your team works.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#contact">Talk to an expert <ArrowIcon /></a>
+              <a className="button button-primary" href="#contact">Talk to our team <ArrowIcon /></a>
               <a className="text-link" href="#services">Explore services <span>↓</span></a>
             </div>
-            <div className="hero-proof"><span className="proof-dots"><i /><i /><i /></span><span>Technology, with people at the heart of it.</span></div>
+            <div className="hero-proof"><span className="proof-dots"><i /><i /><i /></span><span>Practical advice. Thoughtful setup. Ongoing support.</span></div>
           </div>
           <SolarSystem />
         </div>
@@ -79,8 +81,8 @@ export default function Home() {
       <section className="services section-pad" id="services">
         <div className="container">
           <div className="section-intro">
-            <div><div className="eyebrow"><span className="eyebrow-line" /> What we do</div><h2>Good technology.<br /><em>Better business.</em></h2></div>
-            <p>Practical solutions for the conversations you have and the systems you rely on. One trusted partner, all under one roof.</p>
+            <div><div className="eyebrow"><span className="eyebrow-line" /> Core services</div><h2>Technology for<br /><em>the way you work.</em></h2></div>
+            <p>Business communication and IT support, connected through one trusted technology partner.</p>
           </div>
           <div className="service-cards">
             <article className="service-card comm-card">
